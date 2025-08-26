@@ -3,6 +3,7 @@ package com.codehunt.portfolio.controller;
 
 
 
+import com.codehunt.portfolio.service.ServicesService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;
@@ -20,9 +21,11 @@ import com.codehunt.portfolio.validation.FirstCheck;
 @Controller
 @RequestMapping("client")
 public class MyController {
-	
-	
-	
+
+
+	@Autowired
+	private ServicesService servicesService;
+
 	@Autowired(required=true)
 	private MyService myService;
 
@@ -63,12 +66,15 @@ public class MyController {
 		
 	}
 	@GetMapping("/services")
-	public String services() {
+
+
+		public String services(Model model) {
+			model.addAttribute("listOfAllServies",servicesService.readAllServices());
 		return "services";
-		
+
 	}
-	
-	
+
+
 	
 	
 }

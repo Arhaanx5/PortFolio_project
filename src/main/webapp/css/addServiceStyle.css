@@ -1,0 +1,92 @@
+/* Outer container */
+.service-form-container {
+    max-width: 600px;        /* keeps it neat */
+    margin: 40px auto;       /* centers block horizontally */
+    padding: 30px;           /* equal padding left/right */
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    background: #fff;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+/* Heading */
+.service-form-container h1 {
+    margin-bottom: 10px;
+    font-size: 26px;
+    font-weight: bold;
+    color: #333;
+}
+
+/* Message below heading */
+.form-msg {
+    margin: 10px 0 20px 0;
+    padding: 12px 15px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 500;
+    text-align: center;
+    background: #ecf9f1;
+    color: #2e7d32;
+    border: 1px solid #a5d6a7;
+}
+
+/* Form */
+.service-form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;  /* centers form items */
+    gap: 15px;            /* spacing between fields */
+}
+
+/* Inputs, Textarea, File Upload */
+.form-input, 
+.form-textarea, 
+.form-file {
+    width: 100%;              /* take full available width */
+    max-width: 500px;         /* prevent oversize */
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+    color: #333;
+    box-sizing: border-box;   /* padding included in width */
+}
+
+/* Textarea height */
+.form-textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+/* Submit button */
+.submit-btn {
+    width: 100%;
+    max-width: 200px;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    background: #4CAF50;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+.submit-btn:hover {
+    background: #388E3C;
+}
+/* ❌ Error Message (Red) */
+/* ❌ Error Message (Red) */
+.form-error-msg {
+    margin: 10px 0 20px 0;
+    padding: 12px 15px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 500;
+    text-align: center;
+    background: #fdecea;
+    color: #d32f2f;
+    border: 1px solid #f5c2c0;
+}
+ 	

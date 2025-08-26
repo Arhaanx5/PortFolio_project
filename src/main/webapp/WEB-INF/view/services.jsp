@@ -1,5 +1,7 @@
 <%@ page language="java" contentType="text/html; charset=UTF-8"
-    pageEncoding="UTF-8"%>
+    pageEncoding="UTF-8" isELIgnored="false"%>
+    <%@ taglib prefix="c" uri="http://java.sun.com/jsp/jstl/core"%>
+
 <!doctype html>
 <html lang="en">
 
@@ -50,41 +52,25 @@
                     <div class="main_title">
                         <h2>service offers </h2>
                         <p>
-                            Is give may shall likeness made yielding spirit a itself togeth created 
+                            Is give may shall likeness made yielding spirit a itself togeth created
                             after sea <br> is in beast beginning signs open god you're gathering ithe
                         </p>
                     </div>
                 </div>
             </div>
             <div class="row feature_inner">
+                <c:forEach  var="services" items="${listOfAllServies}">
                 <div class="col-lg-3 col-md-6">
-                    <div class="feature_item">
-                        <img src="${pageContext.request.contextPath}/img/services/s1.png" alt="">
-                        <h4>Wp developing</h4>
-                        <p>Creeping for female light years that lesser can't evening heaven isn't bearing tree</p>
+                   <div class="feature_item">
+                        <img    style="width:100%; height:auto;" src="${pageContext.request.contextPath}/img/services/${services.fileName}" alt="">
+                        <h4>${services.title}</h4>
+                        <p>${services.discription }</p>
                     </div>
                 </div>
-                <div class="col-lg-3 col-md-6">
-                    <div class="feature_item">
-                        <img src="${pageContext.request.contextPath}/img/services/s2.png" alt="">
-                        <h4>UI/ux design</h4>
-                        <p>Creeping for female light years that lesser can't evening heaven isn't bearing tree</p>
-                    </div>
-                </div>
-                <div class="col-lg-3 col-md-6">
-                    <div class="feature_item">
-                        <img src="${pageContext.request.contextPath}/img/services/s3.png" alt="">
-                        <h4>Web design</h4>
-                        <p>Creeping for female light years that lesser can't evening heaven isn't bearing tree</p>
-                    </div>
-                </div>
-                <div class="col-lg-3 col-md-6">
-                    <div class="feature_item">
-                        <img src="${pageContext.request.contextPath}/img/services/s4.png" alt="">
-                        <h4>seo optimize</h4>
-                        <p>Creeping for female light years that lesser can't evening heaven isn't bearing tree</p>
-                    </div>
-                </div>
+                </c:forEach>
+
+
+
             </div>
         </div>
     </section>
